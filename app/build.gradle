@@ -1,0 +1,16 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.arwen.h2rootless'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.arwen.h2rootless'
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        debug { minifyEnabled false }
+    }
+}
